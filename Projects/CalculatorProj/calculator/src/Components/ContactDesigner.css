@@ -1,0 +1,9 @@
+.profile-img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain; /* show full image without cropping */
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 5px;
+  background-color: #fff;
+}

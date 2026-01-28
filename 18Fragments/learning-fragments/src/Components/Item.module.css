@@ -1,0 +1,11 @@
+.kgitem {
+  background-color: aquamarine;
+}
+.kgspan {
+  font-weight: 500;
+  color: green;
+}
+
+.button {
+  float: right;
+}
